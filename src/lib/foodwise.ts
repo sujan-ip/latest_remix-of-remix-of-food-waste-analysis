@@ -1,6 +1,6 @@
 import { WASTE_SOURCE } from "./waste-source";
 
-export type MealType = "Breakfast" | "Lunch" | "Snacks" | "Dinner";
+export type MealType = "Breakfast" | "Brunch" | "Lunch" | "Snacks" | "Dinner";
 export type FoodCategory = "Cooked food" | "Packaged food" | "Vegetables" | "Fruits" | "Other";
 export type DonationStatus = "Available" | "Claimed" | "Pickup Scheduled" | "Collected" | "Delivered" | "Expired" | "Cancelled";
 
